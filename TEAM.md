@@ -42,8 +42,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @laminh-h
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Viết và sửa bộ nhận diện trong `nhan-dien.json`: SĐT ba dạng, CCCD kiểm mã tỉnh, biển số, STK cần ngữ cảnh, thẻ kiểm Luhn. Đọc từng dòng báo nhầm, bỏ sót trên tập dev, sửa lỗi regex chặn dấu chấm cuối câu làm sót 3 số căn cước; F1 tập dev từ 0,25 lên 1,00.
+- Điều học được: Mẫu dễ nhầm (dãy 9 đến 14 số) nên để điểm thấp hơn ngưỡng và để ngữ cảnh kéo lên. Kiểm tra mã tỉnh không đủ để loại số khiếu nại vì chúng cũng bắt đầu bằng mã tỉnh hợp lệ, phải dùng từ loại trừ. Khi che trước lúc chia sẻ, bỏ sót đắt hơn báo nhầm.
 
 ### @nghongsan
 
