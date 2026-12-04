@@ -1,21 +1,21 @@
 bang,cot,lop,dlcn,can_cu,owner
-hanh_khach,ho_ten,,,,
-hanh_khach,so_dien_thoai,,,,
-hanh_khach,email,,,,
-hanh_khach,ngay_sinh,,,,
-hanh_khach,dong_y_tiep_thi,,,,
-chuyen_di,diem_don_vi_do_kinh_do,,,,
-chuyen_di,lich_su_chuyen,,,,
-chuyen_di,gia_cuoc_vnd,,,,
-thanh_toan,so_the_token,,,,
-thanh_toan,so_the_4_so_cuoi,,,,
-tai_xe,so_cccd,,,,
-tai_xe,anh_cccd,,,,
-tai_xe,anh_khuon_mat,,,,
-tai_xe,bien_so_xe,,,,
-tai_xe,so_tai_khoan_ngan_hang,,,,
-tai_xe,khai_bao_suc_khoe,,,,
-tai_xe,diem_danh_gia,,,,
-ho_tro,noi_dung_chat,,,,
-bao_cao,doanh_thu_theo_kenh_tuan,,,,
-cong_ty,bang_gia_cong_bo,,,,
+hanh_khach,ho_ten,MAT,co_ban,"NĐ 356/2025/NĐ-CP Điều 3 khoản 1 (họ, chữ đệm và tên)",Trưởng khối Vận hành
+hanh_khach,so_dien_thoai,MAT,co_ban,NĐ 356/2025/NĐ-CP Điều 3 khoản 7 (số điện thoại),Trưởng khối Vận hành
+hanh_khach,email,MAT,co_ban,NĐ 356/2025/NĐ-CP Điều 3 khoản 11 (thông tin khác giúp xác định một người),Trưởng khối Vận hành
+hanh_khach,ngay_sinh,MAT,co_ban,"NĐ 356/2025/NĐ-CP Điều 3 khoản 2 (ngày, tháng, năm sinh)",Trưởng khối Vận hành
+hanh_khach,dong_y_tiep_thi,NOI_BO,co_ban,"NĐ 356/2025/NĐ-CP Điều 3 khoản 11; cờ gắn với một hành khách, là bằng chứng sự đồng ý (Điều 6)",Trưởng khối Vận hành
+chuyen_di,diem_don_vi_do_kinh_do,HAN_CHE,nhay_cam,NĐ 356/2025/NĐ-CP Điều 4 khoản 1 điểm h (vị trí xác định qua dịch vụ định vị),Trưởng khối Vận hành
+chuyen_di,lich_su_chuyen,HAN_CHE,nhay_cam,NĐ 356/2025/NĐ-CP Điều 4 khoản 1 điểm h và điểm l (chuỗi vị trí và hành vi sử dụng dịch vụ của một người),Trưởng khối Vận hành
+chuyen_di,gia_cuoc_vnd,NOI_BO,khong,"Số tiền của một chuyến, không tự xác định được người; thành dữ liệu cá nhân khi ghép với hành khách",Trưởng khối Vận hành
+thanh_toan,so_the_token,MAT,nhay_cam,"NĐ 356/2025/NĐ-CP Điều 4 khoản 1 điểm k (thông tin thẻ ngân hàng); đã giả danh bởi cổng thanh toán, CaseCo không giữ khóa nên xếp MAT thay vì HAN_CHE",Trưởng khối Tài chính
+thanh_toan,so_the_4_so_cuoi,MAT,co_ban,NĐ 356/2025/NĐ-CP Điều 3 khoản 11; bốn số cuối không đủ để dùng thẻ nhưng giúp xác định chủ thẻ khi ghép với họ tên,Trưởng khối Tài chính
+tai_xe,so_cccd,HAN_CHE,co_ban,NĐ 356/2025/NĐ-CP Điều 3 khoản 7 (số định danh cá nhân); CaseCo xếp HAN_CHE vì lộ số kèm ảnh thẻ dẫn tới mạo danh,Trưởng nhóm Quản lý tài xế
+tai_xe,anh_cccd,HAN_CHE,nhay_cam,NĐ 356/2025/NĐ-CP Điều 4 khoản 1 điểm i (hình ảnh thẻ căn cước),Trưởng nhóm Quản lý tài xế
+tai_xe,anh_khuon_mat,HAN_CHE,nhay_cam,"NĐ 356/2025/NĐ-CP Điều 4 khoản 1 điểm đ (dữ liệu sinh trắc học: ảnh dùng đối chiếu khuôn mặt khi đăng nhập, không chỉ là hình ảnh cá nhân ở Điều 3 khoản 6)",Trưởng nhóm Quản lý tài xế
+tai_xe,bien_so_xe,NOI_BO,co_ban,NĐ 356/2025/NĐ-CP Điều 3 khoản 7 (số biển số xe); hiển thị cho hành khách trong chuyến,Trưởng nhóm Quản lý tài xế
+tai_xe,so_tai_khoan_ngan_hang,HAN_CHE,nhay_cam,"NĐ 356/2025/NĐ-CP Điều 4 khoản 1 điểm k (thông tin tài khoản ngân hàng); đã hỏi Pháp chế số tài khoản do CaseCo giữ có thuộc điểm k không, tạm xử lý như nhạy cảm",Trưởng nhóm Quản lý tài xế
+tai_xe,khai_bao_suc_khoe,HAN_CHE,nhay_cam,NĐ 356/2025/NĐ-CP Điều 4 khoản 1 điểm d (tình trạng sức khỏe),Trưởng nhóm Quản lý tài xế
+tai_xe,diem_danh_gia,NOI_BO,co_ban,NĐ 356/2025/NĐ-CP Điều 3 khoản 11 (gắn với một tài xế cụ thể),Trưởng nhóm Quản lý tài xế
+ho_tro,noi_dung_chat,HAN_CHE,nhay_cam,"NĐ 356/2025/NĐ-CP Điều 4 khoản 1 điểm h, i, k: chat tự do chứa địa chỉ đón, số căn cước, số thẻ; bản đã che bằng quet_pii.py hạ xuống MAT",Trưởng khối Vận hành
+bao_cao,doanh_thu_theo_kenh_tuan,NOI_BO,khong,"Số liệu tổng hợp theo kênh và tuần, không gắn với người",Trưởng khối Tài chính
+cong_ty,bang_gia_cong_bo,CONG_KHAI,khong,Đã công bố trên website,Trưởng khối Vận hành
