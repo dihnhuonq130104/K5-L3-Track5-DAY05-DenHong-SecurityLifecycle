@@ -37,8 +37,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @Thuydesign
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Phân loại 20 trường vào bốn lớp, ghi căn cứ đến điểm, khoản của NĐ 356/2025 (ví dụ ảnh khuôn mặt dùng đối chiếu đăng nhập là sinh trắc học, điểm đ, chứ không chỉ là hình ảnh cá nhân ở Điều 3). Chọn toán tử che cho từng loại theo người nhận và tạo bản che tập kiểm.
+- Điều học được: Token tất định nối được bảng nhưng cũng nối được các tập với nhau, nên dữ liệu token hóa vẫn là dữ liệu cá nhân đã giả danh; chỉ dùng token cho loại thật sự cần nối (SĐT), các loại khác thay bằng nhãn hoặc chỉ giữ 4 số cuối.
 
 ### @laminh-h
 
