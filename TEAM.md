@@ -47,5 +47,5 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @nghongsan
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Viết ma trận truy cập 4 vai trò × 4 lớp theo mặc định từ chối, thêm điều kiện `co_ticket`, `trong_ca` và danh sách mục đích cho dữ liệu Hạn chế; chạy 10 yêu cầu (6 CẤP, 4 TỪ CHỐI) và giải thích từng quyết định; chỉ ra chỗ tách nhiệm vụ giữa người sửa STK tài xế và người duyệt chi thưởng.
+- Điều học được: RBAC chỉ trả lời vai trò nào được thấy lớp nào; ABAC thêm điều kiện ngữ cảnh. Cùng là tổng đài viên, cùng một trường, nhưng có ticket và trong ca thì được thấy số thật, ngoài ca thì bị từ chối. Mục đích cũng phải được kiểm: gọi lại khách không cần số căn cước tài xế.
