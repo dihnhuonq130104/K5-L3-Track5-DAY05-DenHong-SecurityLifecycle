@@ -32,8 +32,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @dihnhuonq130104
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Lập lịch lưu giữ cho 10 tập dữ liệu: tìm sàn luật cho chuyến đi (NĐ 158/2024 Điều 18, 03 năm), GSHT và camera lái xe (TT 71/2024 Điều 11, 01 năm và 03 tháng), chứng từ kế toán (NĐ 174/2016 Điều 13, 10 năm); chạy `kiem_luu_giu.py` và kiểm ba lệnh giữ pháp lý năm 2022 không bị xóa. Gom Charter (chép RACI Ngày 2, glossary và lineage Ngày 4, viết chín ý Ngày 5) và điền soát chéo owner trong `checkpoint-1.md`.
+- Điều học được: Lệnh giữ pháp lý đứng trên lịch lưu giữ: dữ liệu hết hạn mà đang là chứng cứ thì không được xóa, và chỉ người đặt lệnh mới được gỡ. Ngược lại, lệnh giữ đã hết hiệu lực (thanh tra thuế 2020) thì dữ liệu phải trở lại lịch bình thường, giữ thêm cũng là vi phạm.
 
 ### @Thuydesign
 
