@@ -1,11 +1,11 @@
 tap_du_lieu,thoi_han_thang,tinh_tu,can_cu,khi_het_han,owner,ghi_chu
-anh_cccd_tai_xe,,cuoi_nam_tao,,,,
-anh_khuon_mat_tai_xe,,cuoi_nam_tao,,,,
-chat_ho_tro,,cuoi_nam_tao,,,,
-chung_tu_thanh_toan,,cuoi_nam_tao,,,,
-chuyen_di,,cuoi_nam_tao,,,,
-diem_gps_tho,,cuoi_nam_tao,,,,
-du_lieu_gsht,,cuoi_nam_tao,,,,
-ghi_am_tong_dai,,cuoi_nam_tao,,,,
-hinh_anh_lai_xe,,cuoi_nam_tao,,,,
-log_dang_nhap,,cuoi_nam_tao,,,,
+anh_cccd_tai_xe,12,cuoi_nam_tao,"Không có sàn luật. Mục đích: đối chiếu eKYC khi duyệt hồ sơ; NĐ 356/2025/NĐ-CP Điều 4 khoản 1 điểm i (nhạy cảm) nên giữ ngắn nhất có thể; công khai thời hạn theo Luật 19/2023/QH15 Điều 16, 17, 20; chờ Pháp chế xác nhận",XOA,Trưởng nhóm Quản lý tài xế,Tài xế đang hoạt động cần tính từ năm nghỉ việc chứ không phải năm tạo: đề xuất thêm cột ngày nghỉ vào kho. Lệnh giữ thanh tra thuế 2020 đã hết hiệu lực 30/6/2025 nên năm 2020 được xóa
+anh_khuon_mat_tai_xe,12,cuoi_nam_tao,"Không có sàn luật. Mục đích: đối chiếu khuôn mặt khi đăng nhập; NĐ 356/2025/NĐ-CP Điều 4 khoản 1 điểm đ (sinh trắc học); Luật 19/2023/QH15 Điều 16, 17, 20; chờ Pháp chế xác nhận",XOA,Trưởng nhóm Quản lý tài xế,Chỉ giữ mẫu khuôn mặt mới nhất của tài xế đang hoạt động; ảnh cũ hơn 12 tháng sau năm tạo bị xóa
+chat_ho_tro,24,cuoi_nam_tao,"Không có sàn luật. Mục đích: giải quyết khiếu nại và tranh chấp với khách; Luật 19/2023/QH15 Điều 16, 17, 20 (công khai thời hạn trước khi thu, hủy khi hết hạn); chờ Pháp chế xác nhận 24 tháng đủ cho thời hiệu khởi kiện",XOA,Trưởng khối Vận hành,Năm 2022 đang giữ pháp lý (vụ kiện tai nạn 8/2022): không xóa cho tới khi Trưởng ban Pháp chế gỡ lệnh
+chung_tu_thanh_toan,120,cuoi_nam_tao,NĐ 174/2016/NĐ-CP Điều 13: chứng từ kế toán dùng trực tiếp ghi sổ lưu tối thiểu 10 năm,XOA,Trưởng khối Tài chính,"Hết hạn thì tiêu hủy theo thủ tục của NĐ 174/2016 (lập hội đồng, biên bản tiêu hủy)"
+chuyen_di,36,cuoi_nam_tao,NĐ 158/2024/NĐ-CP Điều 18 khoản 2 điểm c: đơn vị kinh doanh vận tải dùng hợp đồng điện tử lưu dữ liệu hợp đồng tối thiểu 03 năm,AN_DANH,Trưởng khối Vận hành,"Sau 36 tháng bỏ khóa hành khách, tài xế và tọa độ chính xác, chỉ giữ số liệu gộp theo ngày, kênh, vùng cho phân tích. Hỏi Pháp chế NĐ 218/2026/NĐ-CP sửa NĐ 158 có đổi mốc 03 năm không"
+diem_gps_tho,6,cuoi_nam_tao,"Không có sàn luật: dữ liệu từ app tài xế, không phải thiết bị GSHT nên không theo TT 71/2024/TT-BCA. Mục đích: điều phối, tính cước, xử lý khiếu nại; NĐ 356/2025/NĐ-CP Điều 4 khoản 1 điểm h; Luật 19/2023/QH15 Điều 16, 17, 20; chờ Pháp chế xác nhận",AN_DANH,Trưởng khối Vận hành,"Sau hạn chỉ giữ bản đồ nhiệt gộp theo ô lưới và giờ, không còn mã tài xế"
+du_lieu_gsht,12,cuoi_nam_tao,TT 71/2024/TT-BCA Điều 11 khoản 5: lưu dữ liệu từ thiết bị giám sát hành trình tối thiểu 01 năm,XOA,Trưởng khối Vận hành,Năm 2022 đang giữ pháp lý (dữ liệu hành trình là chứng cứ vụ tai nạn 8/2022)
+ghi_am_tong_dai,12,cuoi_nam_tao,"Không có sàn luật. Mục đích: kiểm soát chất lượng và giải quyết khiếu nại qua điện thoại; Luật 19/2023/QH15 Điều 16, 17, 20; chờ Pháp chế xác nhận",XOA,Trưởng khối Vận hành,Năm 2022 đang giữ pháp lý (cùng vụ kiện 8/2022)
+hinh_anh_lai_xe,3,cuoi_nam_tao,TT 71/2024/TT-BCA Điều 11 khoản 5: lưu dữ liệu từ thiết bị ghi nhận hình ảnh người lái xe tối thiểu 03 tháng,XOA,Trưởng nhóm Quản lý tài xế,Tính từ cuối năm tạo nên mọi ảnh được giữ ít nhất 3 tháng; không giữ lâu hơn vì là hình ảnh cá nhân của tài xế
+log_dang_nhap,24,cuoi_nam_tao,NĐ 53/2022/NĐ-CP Điều 27 khoản 3: nhật ký hệ thống lưu tối thiểu 12 tháng; CaseCo chọn 24 tháng để điều tra sự cố phát hiện muộn,XOA,Giám đốc An ninh thông tin,Owner là chức danh chịu trách nhiệm chính sách giám sát truy cập; Data Engineering vẫn là custodian chạy lệnh xóa

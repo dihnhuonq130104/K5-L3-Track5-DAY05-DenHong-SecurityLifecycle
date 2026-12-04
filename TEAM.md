@@ -1,17 +1,19 @@
 # TEAM · Track 5 · Day 05
 
-- **Tên nhóm**
+- **Tên nhóm** DenHong
 - **Lớp**
 - **Nhóm chấm chéo Checkpoint 1 của chúng tôi**
 
 ## Thành viên
 
-Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi phần việc ở Lab 5 và Checkpoint 1 vào cột Phân công.
+Ghi phần việc ở Lab 5 và Checkpoint 1 vào cột Phân công.
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| 1 | @dihnhuonq130104 | Đinh Thị Hường | 2A202603569 | Nhóm trưởng. Lịch lưu giữ (`ngay-05/lich-luu-giu.csv`, Chặng 4 trong `lab-5.md`); giữ bảng owner chung và soát chéo owner; gom Charter (`capstone/van-hanh/charter-v0.md`) và `capstone/checkpoint-1.md`; chạy `python3 -m labkit` trước khi nộp |
+| 2 | @Thuydesign | Nguyễn Thị Thanh Thúy | 2A202603523 | Phân loại 20 trường (`ngay-05/phan-loai-truong.csv`) và chính sách che (`ngay-05/chinh-sach-che.json`, Chặng 2 trong `lab-5.md`); viết các ý phân loại và kỹ thuật bảo vệ trong Charter |
+| 3 | @laminh-h | Hoàng Lam Minh | 2A202603566 | Bộ nhận diện dữ liệu cá nhân (`ngay-05/nhan-dien.json`, Chặng 1 trong `lab-5.md`): sửa SDT, thêm CCCD, BIEN_SO, STK, THE; chạy `quet_pii.py` trên tập dev và tạo bản đã che tập kiểm |
+| 4 | @nghongsan | Nguyễn Thị Hồng San | 2A202603513 | Ma trận truy cập (`ngay-05/ma-tran-truy-cap.csv`, Chặng 3 trong `lab-5.md`): 4 vai trò × 4 lớp, chạy 10 yêu cầu, chỉ ra chỗ tách nhiệm vụ; viết các ý mô hình truy cập và duyệt quyền trong Charter |
 
 ## Vai trong ba chu trình và Lab 5
 
@@ -19,16 +21,31 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON), **Ngư
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · phân loại | | | |
-| Chu trình 2 · truy cập | | | |
-| Chu trình 3 · bảo vệ và vòng đời | | | |
-| Lab 5 | | | |
+| Chu trình 1 · phân loại | @Thuydesign | @dihnhuonq130104, @nghongsan | @laminh-h |
+| Chu trình 2 · truy cập | @nghongsan | @Thuydesign, @laminh-h | @dihnhuonq130104 |
+| Chu trình 3 · bảo vệ và vòng đời | @dihnhuonq130104 | @laminh-h, @Thuydesign | @nghongsan |
+| Lab 5 | @laminh-h | @nghongsan, @dihnhuonq130104 | @Thuydesign |
 
 ## INDIVIDUAL
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
-### @ten-github
+### @dihnhuonq130104
+
+- Việc đã làm:
+- Điều học được:
+
+### @Thuydesign
+
+- Việc đã làm:
+- Điều học được:
+
+### @laminh-h
+
+- Việc đã làm:
+- Điều học được:
+
+### @nghongsan
 
 - Việc đã làm:
 - Điều học được:
